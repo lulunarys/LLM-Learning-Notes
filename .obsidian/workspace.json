@@ -1,0 +1,252 @@
+{
+  "main": {
+    "id": "0b4fc72627ecc6aa",
+    "type": "split",
+    "children": [
+      {
+        "id": "ed906cf21795a243",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c94fe26d522a8416",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AI产品经理/AI产品开发：从架构设计到开发验收全流程.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "AI产品开发：从架构设计到开发验收全流程"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "cd9fa7c1774ea9a2",
+    "type": "split",
+    "children": [
+      {
+        "id": "c21143e4d76a4387",
+        "type": "tabs",
+        "dimension": 56.12745098039215,
+        "children": [
+          {
+            "id": "9ef33f3cc5548f06",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "b1b9e50ef6e7a143",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "5a07e422af306435",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      },
+      {
+        "id": "3e9738b2c06b80c2",
+        "type": "tabs",
+        "dimension": 43.87254901960785,
+        "children": [
+          {
+            "id": "83ba9abfcd5f69fa",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "3c5fa68b72b970c2",
+    "type": "split",
+    "children": [
+      {
+        "id": "ced518f1667e66d7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ff3d3f88384ec824",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "AI产品经理/AI产品开发：从架构设计到开发验收全流程.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for AI产品开发：从架构设计到开发验收全流程"
+            }
+          },
+          {
+            "id": "0a9b84abfdaf24b4",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "aa2ecfacc37f18e3",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "2e4445f23df28a62",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "AI产品经理/AI产品开发：从架构设计到开发验收全流程.md",
+                "followCursor": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of AI产品开发：从架构设计到开发验收全流程"
+            }
+          },
+          {
+            "id": "51bdd64a28a1fd85",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          },
+          {
+            "id": "23cfbd9f5884f0cc",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {},
+              "icon": "spreadsheet",
+              "title": "Advanced Tables"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "workspaces:Manage workspace layouts": false,
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-kanban:Create new board": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "51bdd64a28a1fd85",
+  "lastOpenFiles": [
+    "Excalidraw/Drawing 2025-06-16 11.02.10.excalidraw.md",
+    "Excalidraw/Drawing 2026-01-07 08.58.56.excalidraw.md",
+    "AI学习笔记/OCR工具记录.md",
+    "AI学习笔记/文献阅读/企业级智能体产业落地研究报告.md",
+    "AI产品经理/AI产品开发：从架构设计到开发验收全流程.md",
+    "AI产品经理/AI产品模型评估：从数据收集到模型训练.md",
+    "AI学习笔记/Notebook Figures/Pasted image 20250809141301.png",
+    "AI学习笔记/RAG-不同阶段质量提升实践.md",
+    "Excalidraw/Drawing 2025-12-29 11.09.24.excalidraw.md",
+    "知乎课程学习记录.md",
+    "名词记录.md",
+    "Untitled.base",
+    "AI学习笔记/RAG-高效召回方法.md",
+    "AI学习笔记/RAG-召回优化.md",
+    "AI学习笔记/Notebook Figures/Pasted image 20251107151528.png",
+    "AI学习笔记/Notebook Figures/Pasted image 20251107151319.png",
+    "AI学习笔记/文献阅读",
+    "AI学习笔记/Notebook Figures/Pasted image 20250809141322.png",
+    "Untitled 1.base",
+    "Excalidraw/Drawing 2025-09-19 11.44.47.excalidraw.md",
+    "Untitled 2.base",
+    "AI学习笔记/小红书模型信息.md",
+    "AI产品经理/Figures/AI产品模型评估：从数据收集到模型训练.excalidraw.md",
+    "AI学习笔记/Notebook Figures",
+    "AI产品经理/Figures",
+    "AI学习笔记/机器学习模型特征预处理.md",
+    "AI产品经理",
+    "AI学习笔记",
+    "开发需求表 1.md",
+    "开发需求表.md",
+    "2025-07-30.md",
+    "Untitled.canvas",
+    "Welcome.md",
+    "2025-06-16.md",
+    "Excalidraw"
+  ]
+}
