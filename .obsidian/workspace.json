@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "ed906cf21795a243",
+        "id": "460fc55deabf31d5",
         "type": "tabs",
         "children": [
           {
-            "id": "c94fe26d522a8416",
+            "id": "14595b7a6b2c5e08",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "AI产品经理/AI产品开发：从架构设计到开发验收全流程.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "AI产品开发：从架构设计到开发验收全流程"
+              "title": "New tab"
             }
           }
         ]
@@ -211,13 +207,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "51bdd64a28a1fd85",
+  "active": "14595b7a6b2c5e08",
   "lastOpenFiles": [
+    "AI产品经理/AI产品开发：从架构设计到开发验收全流程.md",
+    "Excalidraw/Drawing 2026-03-20 15.14.40.excalidraw.md",
     "Excalidraw/Drawing 2025-06-16 11.02.10.excalidraw.md",
     "Excalidraw/Drawing 2026-01-07 08.58.56.excalidraw.md",
     "AI学习笔记/OCR工具记录.md",
     "AI学习笔记/文献阅读/企业级智能体产业落地研究报告.md",
-    "AI产品经理/AI产品开发：从架构设计到开发验收全流程.md",
     "AI产品经理/AI产品模型评估：从数据收集到模型训练.md",
     "AI学习笔记/Notebook Figures/Pasted image 20250809141301.png",
     "AI学习笔记/RAG-不同阶段质量提升实践.md",
